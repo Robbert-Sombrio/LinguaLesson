@@ -1,0 +1,362 @@
+[
+ {
+  "text": "Harvard",
+  "start": 0.06,
+  "end": 0.45,
+  "id": "w0"
+ },
+ {
+  "text": "Business",
+  "start": 0.45,
+  "end": 0.96,
+  "id": "w1"
+ },
+ {
+  "text": "Review",
+  "start": 0.97,
+  "end": 1.35,
+  "id": "w2"
+ },
+ {
+  "text": "puts",
+  "start": 1.37,
+  "end": 1.62,
+  "id": "w3"
+ },
+ {
+  "text": "it",
+  "start": 1.62,
+  "end": 1.75,
+  "id": "w4"
+ },
+ {
+  "text": "bluntly:",
+  "start": 1.75,
+  "end": 2.36,
+  "id": "w5"
+ },
+ {
+  "text": "without",
+  "start": 2.42,
+  "end": 2.86,
+  "id": "w6"
+ },
+ {
+  "text": "explicit",
+  "start": 2.86,
+  "end": 3.44,
+  "id": "w7"
+ },
+ {
+  "text": "trade-offs,",
+  "start": 3.44,
+  "end": 4.32,
+  "id": "w8"
+ },
+ {
+  "text": "everything",
+  "start": 4.32,
+  "end": 4.84,
+  "id": "w9"
+ },
+ {
+  "text": "remains",
+  "start": 4.84,
+  "end": 5.39,
+  "id": "w10"
+ },
+ {
+  "text": "important.",
+  "start": 5.47,
+  "end": 6.12,
+  "id": "w11"
+ },
+ {
+  "text": "And",
+  "start": 6.18,
+  "end": 6.3,
+  "id": "w12"
+ },
+ {
+  "text": "when",
+  "start": 6.3,
+  "end": 6.54,
+  "id": "w13"
+ },
+ {
+  "text": "everything",
+  "start": 6.54,
+  "end": 7.13,
+  "id": "w14"
+ },
+ {
+  "text": "is",
+  "start": 7.13,
+  "end": 7.25,
+  "id": "w15"
+ },
+ {
+  "text": "important,",
+  "start": 7.25,
+  "end": 7.9,
+  "id": "w16"
+ },
+ {
+  "text": "nothing",
+  "start": 7.91,
+  "end": 8.59,
+  "id": "w17"
+ },
+ {
+  "text": "truly",
+  "start": 8.59,
+  "end": 9.07,
+  "id": "w18"
+ },
+ {
+  "text": "is.",
+  "start": 9.07,
+  "end": 9.56,
+  "id": "w19"
+ },
+ {
+  "text": "Trade-off,",
+  "start": 9.63,
+  "end": 10.61,
+  "id": "w20"
+ },
+ {
+  "text": "stress",
+  "start": 10.61,
+  "end": 11.19,
+  "id": "w21"
+ },
+ {
+  "text": "on",
+  "start": 11.19,
+  "end": 11.34,
+  "id": "w22"
+ },
+ {
+  "text": "trade.",
+  "start": 11.39,
+  "end": 12.2,
+  "id": "w23"
+ },
+ {
+  "text": "A",
+  "start": 12.2,
+  "end": 12.26,
+  "id": "w24"
+ },
+ {
+  "text": "trade-off",
+  "start": 12.26,
+  "end": 12.84,
+  "id": "w25"
+ },
+ {
+  "text": "is",
+  "start": 12.84,
+  "end": 12.97,
+  "id": "w26"
+ },
+ {
+  "text": "what",
+  "start": 12.97,
+  "end": 13.23,
+  "id": "w27"
+ },
+ {
+  "text": "you",
+  "start": 13.23,
+  "end": 13.39,
+  "id": "w28"
+ },
+ {
+  "text": "give",
+  "start": 13.43,
+  "end": 13.68,
+  "id": "w29"
+ },
+ {
+  "text": "up",
+  "start": 13.68,
+  "end": 13.81,
+  "id": "w30"
+ },
+ {
+  "text": "to",
+  "start": 13.81,
+  "end": 13.94,
+  "id": "w31"
+ },
+ {
+  "text": "get",
+  "start": 13.94,
+  "end": 14.13,
+  "id": "w32"
+ },
+ {
+  "text": "something",
+  "start": 14.13,
+  "end": 14.72,
+  "id": "w33"
+ },
+ {
+  "text": "else.",
+  "start": 14.72,
+  "end": 15.24,
+  "id": "w34"
+ },
+ {
+  "text": "Try",
+  "start": 15.3,
+  "end": 15.46,
+  "id": "w35"
+ },
+ {
+  "text": "it:",
+  "start": 15.46,
+  "end": 15.74,
+  "id": "w36"
+ },
+ {
+  "text": "\"We",
+  "start": 15.74,
+  "end": 15.88,
+  "id": "w37"
+ },
+ {
+  "text": "need",
+  "start": 15.88,
+  "end": 16.17,
+  "id": "w38"
+ },
+ {
+  "text": "to",
+  "start": 16.17,
+  "end": 16.31,
+  "id": "w39"
+ },
+ {
+  "text": "name",
+  "start": 16.31,
+  "end": 16.59,
+  "id": "w40"
+ },
+ {
+  "text": "the",
+  "start": 16.6,
+  "end": 16.73,
+  "id": "w41"
+ },
+ {
+  "text": "trade-off,",
+  "start": 16.84,
+  "end": 17.68,
+  "id": "w42"
+ },
+ {
+  "text": "speed",
+  "start": 17.68,
+  "end": 18.28,
+  "id": "w43"
+ },
+ {
+  "text": "or",
+  "start": 18.35,
+  "end": 18.53,
+  "id": "w44"
+ },
+ {
+  "text": "quality.\"",
+  "start": 18.53,
+  "end": 19.76,
+  "id": "w45"
+ },
+ {
+  "text": "Try",
+  "start": 19.82,
+  "end": 19.96,
+  "id": "w46"
+ },
+ {
+  "text": "this",
+  "start": 19.96,
+  "end": 20.22,
+  "id": "w47"
+ },
+ {
+  "text": "word",
+  "start": 20.22,
+  "end": 20.5,
+  "id": "w48"
+ },
+ {
+  "text": "at",
+  "start": 20.5,
+  "end": 20.63,
+  "id": "w49"
+ },
+ {
+  "text": "your",
+  "start": 20.63,
+  "end": 20.9,
+  "id": "w50"
+ },
+ {
+  "text": "next",
+  "start": 20.9,
+  "end": 21.17,
+  "id": "w51"
+ },
+ {
+  "text": "meeting.",
+  "start": 21.17,
+  "end": 21.68,
+  "id": "w52"
+ },
+ {
+  "text": "Follow",
+  "start": 21.74,
+  "end": 22.07,
+  "id": "w53"
+ },
+ {
+  "text": "Sean",
+  "start": 22.07,
+  "end": 22.33,
+  "id": "w54"
+ },
+ {
+  "text": "Watson",
+  "start": 22.33,
+  "end": 22.72,
+  "id": "w55"
+ },
+ {
+  "text": "for",
+  "start": 22.72,
+  "end": 22.87,
+  "id": "w56"
+ },
+ {
+  "text": "more",
+  "start": 22.91,
+  "end": 23.17,
+  "id": "w57"
+ },
+ {
+  "text": "English",
+  "start": 23.17,
+  "end": 23.63,
+  "id": "w58"
+ },
+ {
+  "text": "tips.",
+  "start": 23.63,
+  "end": 24.12,
+  "id": "w59"
+ }
+]

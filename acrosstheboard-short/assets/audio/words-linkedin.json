@@ -1,0 +1,362 @@
+[
+ {
+  "text": "Fortune",
+  "start": 0.08,
+  "end": 0.57,
+  "id": "w0"
+ },
+ {
+  "text": "calls",
+  "start": 0.57,
+  "end": 0.98,
+  "id": "w1"
+ },
+ {
+  "text": "them",
+  "start": 0.98,
+  "end": 1.3,
+  "id": "w2"
+ },
+ {
+  "text": "peanut",
+  "start": 1.3,
+  "end": 1.79,
+  "id": "w3"
+ },
+ {
+  "text": "butter",
+  "start": 1.79,
+  "end": 2.28,
+  "id": "w4"
+ },
+ {
+  "text": "raises.",
+  "start": 2.28,
+  "end": 2.8,
+  "id": "w5"
+ },
+ {
+  "text": "Around",
+  "start": 2.88,
+  "end": 3.31,
+  "id": "w6"
+ },
+ {
+  "text": "44%",
+  "start": 3.31,
+  "end": 3.9,
+  "id": "w7"
+ },
+ {
+  "text": "of",
+  "start": 3.9,
+  "end": 3.91,
+  "id": "w8"
+ },
+ {
+  "text": "employers",
+  "start": 4.07,
+  "end": 4.83,
+  "id": "w9"
+ },
+ {
+  "text": "plan",
+  "start": 4.83,
+  "end": 5.14,
+  "id": "w10"
+ },
+ {
+  "text": "uniform",
+  "start": 5.14,
+  "end": 5.95,
+  "id": "w11"
+ },
+ {
+  "text": "across",
+  "start": 6.04,
+  "end": 6.43,
+  "id": "w12"
+ },
+ {
+  "text": "the",
+  "start": 6.43,
+  "end": 6.66,
+  "id": "w13"
+ },
+ {
+  "text": "board",
+  "start": 6.66,
+  "end": 7.05,
+  "id": "w14"
+ },
+ {
+  "text": "wage",
+  "start": 7.05,
+  "end": 7.36,
+  "id": "w15"
+ },
+ {
+  "text": "bumps.",
+  "start": 7.36,
+  "end": 7.99,
+  "id": "w16"
+ },
+ {
+  "text": "Across",
+  "start": 8.08,
+  "end": 8.46,
+  "id": "w17"
+ },
+ {
+  "text": "the",
+  "start": 8.46,
+  "end": 8.69,
+  "id": "w18"
+ },
+ {
+  "text": "board",
+  "start": 8.69,
+  "end": 9.07,
+  "id": "w19"
+ },
+ {
+  "text": "means",
+  "start": 9.07,
+  "end": 9.45,
+  "id": "w20"
+ },
+ {
+  "text": "applied",
+  "start": 9.45,
+  "end": 9.99,
+  "id": "w21"
+ },
+ {
+  "text": "equally",
+  "start": 9.99,
+  "end": 10.37,
+  "id": "w22"
+ },
+ {
+  "text": "to",
+  "start": 10.37,
+  "end": 10.82,
+  "id": "w23"
+ },
+ {
+  "text": "everyone.",
+  "start": 10.82,
+  "end": 11.32,
+  "id": "w24"
+ },
+ {
+  "text": "Like",
+  "start": 11.4,
+  "end": 11.55,
+  "id": "w25"
+ },
+ {
+  "text": "peanut",
+  "start": 11.6,
+  "end": 11.95,
+  "id": "w26"
+ },
+ {
+  "text": "butter,",
+  "start": 11.95,
+  "end": 12.43,
+  "id": "w27"
+ },
+ {
+  "text": "spread",
+  "start": 12.59,
+  "end": 12.9,
+  "id": "w28"
+ },
+ {
+  "text": "evenly",
+  "start": 12.98,
+  "end": 13.35,
+  "id": "w29"
+ },
+ {
+  "text": "over",
+  "start": 13.35,
+  "end": 13.65,
+  "id": "w30"
+ },
+ {
+  "text": "the",
+  "start": 13.65,
+  "end": 13.7,
+  "id": "w31"
+ },
+ {
+  "text": "whole",
+  "start": 14.12,
+  "end": 14.23,
+  "id": "w32"
+ },
+ {
+  "text": "slice.",
+  "start": 14.23,
+  "end": 14.8,
+  "id": "w33"
+ },
+ {
+  "text": "Try",
+  "start": 14.92,
+  "end": 15.15,
+  "id": "w34"
+ },
+ {
+  "text": "it:",
+  "start": 15.15,
+  "end": 15.67,
+  "id": "w35"
+ },
+ {
+  "text": "\"We're",
+  "start": 15.76,
+  "end": 16.03,
+  "id": "w36"
+ },
+ {
+  "text": "making",
+  "start": 16.03,
+  "end": 16.45,
+  "id": "w37"
+ },
+ {
+  "text": "an",
+  "start": 16.45,
+  "end": 16.59,
+  "id": "w38"
+ },
+ {
+  "text": "across",
+  "start": 16.59,
+  "end": 17.01,
+  "id": "w39"
+ },
+ {
+  "text": "the",
+  "start": 17.01,
+  "end": 17.22,
+  "id": "w40"
+ },
+ {
+  "text": "board",
+  "start": 17.22,
+  "end": 17.57,
+  "id": "w41"
+ },
+ {
+  "text": "change",
+  "start": 17.57,
+  "end": 17.99,
+  "id": "w42"
+ },
+ {
+  "text": "to",
+  "start": 17.99,
+  "end": 18.06,
+  "id": "w43"
+ },
+ {
+  "text": "the",
+  "start": 18.06,
+  "end": 18.48,
+  "id": "w44"
+ },
+ {
+  "text": "policy.\"",
+  "start": 18.48,
+  "end": 19,
+  "id": "w45"
+ },
+ {
+  "text": "Try",
+  "start": 19.08,
+  "end": 19.18,
+  "id": "w46"
+ },
+ {
+  "text": "this",
+  "start": 19.18,
+  "end": 19.42,
+  "id": "w47"
+ },
+ {
+  "text": "word",
+  "start": 19.42,
+  "end": 19.66,
+  "id": "w48"
+ },
+ {
+  "text": "at",
+  "start": 19.66,
+  "end": 19.78,
+  "id": "w49"
+ },
+ {
+  "text": "your",
+  "start": 19.78,
+  "end": 20.02,
+  "id": "w50"
+ },
+ {
+  "text": "next",
+  "start": 20.02,
+  "end": 20.11,
+  "id": "w51"
+ },
+ {
+  "text": "meeting.",
+  "start": 20.27,
+  "end": 20.9,
+  "id": "w52"
+ },
+ {
+  "text": "Follow",
+  "start": 20.98,
+  "end": 21.28,
+  "id": "w53"
+ },
+ {
+  "text": "Sean",
+  "start": 21.28,
+  "end": 21.53,
+  "id": "w54"
+ },
+ {
+  "text": "Watson",
+  "start": 21.53,
+  "end": 21.91,
+  "id": "w55"
+ },
+ {
+  "text": "for",
+  "start": 21.91,
+  "end": 22.01,
+  "id": "w56"
+ },
+ {
+  "text": "more",
+  "start": 22.17,
+  "end": 22.35,
+  "id": "w57"
+ },
+ {
+  "text": "English",
+  "start": 22.35,
+  "end": 22.79,
+  "id": "w58"
+ },
+ {
+  "text": "tips.",
+  "start": 22.79,
+  "end": 23.27,
+  "id": "w59"
+ }
+]

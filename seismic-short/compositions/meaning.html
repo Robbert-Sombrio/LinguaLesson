@@ -1,0 +1,69 @@
+<template>
+  <style>
+    @font-face { font-family: "Lora"; src: url("assets/fonts/lora-500-normal.woff2") format("woff2"); font-weight: 400 700; font-style: normal; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .kick { position: absolute; left: 70px; top: 300px; font-family: "Inter", sans-serif; font-size: 30px; font-weight: 700; letter-spacing: 0.2em; color: #e2483f; }
+    .kickc { left: 0; right: 0; text-align: center; }
+    .cardwrap { position: absolute; left: 70px; right: 70px; filter: drop-shadow(0 16px 24px rgba(30,38,51,0.18)); }
+    .card { background: #fbfaf6; padding: 28px 38px 34px; }
+    .cardq { border-left: 12px solid #e3a728; }
+    .mast { font-family: "Lora", serif; font-weight: 700; font-size: 44px; color: #2e3642; border-bottom: 4px double #2e3642; padding-bottom: 10px; display: flex; justify-content: space-between; align-items: baseline; }
+    .mast span { font-family: "Inter", sans-serif; font-size: 28px; font-weight: 700; letter-spacing: 0.14em; color: #555c66; }
+    .src { font-family: "Inter", sans-serif; font-size: 28px; font-weight: 800; letter-spacing: 0.14em; color: #9a6a12; }
+    .head { font-family: "Lora", serif; font-size: 50px; line-height: 1.22; color: #2e3642; margin-top: 14px; }
+    .quote { font-family: "Lora", serif; font-size: 54px; line-height: 1.25; color: #2e3642; margin-top: 12px; }
+    .hw { position: relative; display: inline-block; isolation: isolate; font-weight: 700; }
+    .hw b { position: absolute; left: -8px; right: -8px; top: 20%; bottom: 4%; background: #e3a728; opacity: 0.75; z-index: -1; transform-origin: left center; }
+    .big { position: absolute; left: 0; right: 0; text-align: center; font-family: "Lora", serif; font-weight: 700; color: #2e3642; letter-spacing: -0.02em; }
+    .blk { position: absolute; bottom: 0; height: 110px; display: flex; align-items: center; justify-content: center; font-family: "Lora", serif; font-weight: 700; font-size: 66px; color: #2e3642; background: #b8cce2; }
+    .gold { background: #e3a728; color: #1f2733; }
+    .lab { position: absolute; left: 0; right: 0; text-align: center; font-family: "Lora", serif; font-weight: 700; font-size: 60px; color: #2e3642; }
+    .bubwrap { position: absolute; left: 90px; right: 90px; filter: drop-shadow(0 14px 20px rgba(30,38,51,0.16)); }
+    .bub { background: #fbfaf6; padding: 30px 40px 36px; box-shadow: inset 0 0 0 7px #e3a728; }
+    .line { font-family: "Lora", serif; font-weight: 600; font-size: 60px; line-height: 1.25; color: #2e3642; }
+    .chip { position: absolute; font-family: "Inter", sans-serif; font-size: 34px; font-weight: 800; border-radius: 40px; padding: 12px 30px; }
+    .disc { position: absolute; right: -230px; top: 260px; width: 560px; height: 560px; border-radius: 50%; background: #b8cce2; }
+    .bar { position: absolute; left: -40px; top: 1660px; width: 480px; height: 90px; background: #e3a728; }
+    #s3k0, #s3k1 { left: 0; right: 0; text-align: center; }
+    #s3q { position: absolute; left: 90px; top: 400px; width: 900px; height: 360px; }
+    #s3l0 { top: 800px; }
+    #s3ch { position: absolute; left: 90px; top: 400px; width: 900px; height: 420px; }
+    #s3l1 { top: 860px; }
+  </style>
+  <div id="root" data-composition-id="meaning" data-width="1080" data-height="1920">
+    <div class="kick" id="s3k0">LITERALLY</div>
+    <div class="kick" id="s3k1">IN BUSINESS</div>
+    <svg id="s3q" viewBox="0 0 900 360" data-layout-allow-overflow>
+      <rect x="0" y="0" width="900" height="300" rx="16" fill="#fbfaf6" />
+      <path id="s3sp" d="M0,142 L6,158 L12,142 L18,158 L24,142 L30,158 L36,142 L42,158 L48,142 L54,158 L60,142 L66,158 L72,142 L78,158 L84,142 L90,158 L96,142 L102,158 L108,142 L114,158 L120,142 L126,158 L132,142 L138,158 L144,141 L150,159 L156,141 L162,159 L168,141 L174,160 L180,140 L186,161 L192,139 L198,162 L204,137 L210,164 L216,135 L222,166 L228,133 L234,169 L240,129 L246,173 L252,125 L258,177 L264,120 L270,183 L276,114 L282,190 L288,106 L294,198 L300,98 L306,207 L312,89 L318,216 L324,79 L330,226 L336,68 L342,237 L348,58 L354,247 L360,49 L366,256 L372,40 L378,264 L384,32 L390,271 L396,27 L402,275 L408,23 L414,278 L420,22 L426,278 L432,23 L438,275 L444,27 L450,271 L456,32 L462,264 L468,40 L474,256 L480,49 L486,247 L492,58 L498,237 L504,68 L510,226 L516,79 L522,216 L528,89 L534,207 L540,98 L546,198 L552,106 L558,190 L564,114 L570,183 L576,120 L582,177 L588,125 L594,173 L600,129 L606,169 L612,133 L618,166 L624,135 L630,164 L636,137 L642,162 L648,139 L654,161 L660,140 L666,160 L672,141 L678,159 L684,141 L690,159 L696,141 L702,158 L708,142 L714,158 L720,142 L726,158 L732,142 L738,158 L744,142 L750,158 L756,142 L762,158 L768,142 L774,158 L780,142 L786,158 L792,142 L798,158 L804,142 L810,158 L816,142 L822,158 L828,142 L834,158 L840,142 L846,158 L852,142 L858,158 L864,142 L870,158 L876,142 L882,158 L888,142 L894,158" fill="none" stroke="#e2483f" stroke-width="6" />
+      <g id="s3gr"><rect x="0" y="320" width="420" height="30" fill="#2e3642" /><rect x="440" y="326" width="460" height="30" fill="#2e3642" /></g>
+    </svg>
+    <div class="lab" id="s3l0">related to earthquakes</div>
+    <svg id="s3ch" viewBox="0 0 900 420" data-layout-allow-overflow>
+      <rect x="0" y="0" width="900" height="420" rx="16" fill="#fbfaf6" />
+      <rect class="s3b" x="80" y="300" width="110" height="80" fill="#8fa6c2" />
+      <rect class="s3b" x="240" y="290" width="110" height="90" fill="#8fa6c2" />
+      <rect class="s3b" x="400" y="280" width="110" height="100" fill="#8fa6c2" />
+      <rect id="s3big" x="600" y="40" width="160" height="340" fill="#e3a728" />
+      <rect x="40" y="380" width="820" height="8" fill="#2e3642" />
+    </svg>
+    <div class="lab" id="s3l1">huge + transformative</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s3k0", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.25 }, 0.1);
+    tl.fromTo("#s3q", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.25);
+    tl.fromTo("#s3sp", { strokeDasharray: 3000, strokeDashoffset: 3000 }, { strokeDashoffset: 0, duration: 1.4, ease: "power1.inOut" }, 1.2);
+    tl.to("#s3gr", { y: 6, duration: 0.05, ease: "none", yoyo: true, repeat: 9 }, 1.9);
+    tl.fromTo("#s3l0", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 1.9);
+    tl.to("#s3k0, #s3q, #s3l0", { y: -240, opacity: 0, duration: 0.22, ease: "power2.in", stagger: 0.02 }, 2.8);
+    tl.fromTo("#s3k1", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.25 }, 3.0);
+    tl.fromTo("#s3ch", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 3.05);
+    tl.fromTo(".s3b", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.3, stagger: 0.08 }, 3.3);
+    tl.fromTo("#s3big", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.5, ease: "back.out(1.6)" }, 4.35);
+    tl.fromTo("#s3l1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 4.4);
+    tl.to("#s3k1, #s3ch, #s3l1", { y: -260, opacity: 0, duration: 0.22, ease: "power2.in", stagger: 0.02 }, 6.05);
+
+    window.__timelines["meaning"] = tl;
+  </script>
+</template>

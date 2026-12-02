@@ -1,0 +1,31 @@
+{
+ "hook": [
+  0,
+  8.0
+ ],
+ "word": [
+  8.0,
+  5.0
+ ],
+ "meaning": [
+  13.0,
+  6.3
+ ],
+ "work": [
+  19.3,
+  3.75
+ ],
+ "endcard_start": 23.05,
+ "total": {
+  "youtube": 26.9,
+  "tiktok": 27.97,
+  "instagram": 27.96,
+  "linkedin": 28.42
+ },
+ "voice": {
+  "youtube": 25.9,
+  "tiktok": 26.97,
+  "instagram": 26.96,
+  "linkedin": 27.42
+ }
+}

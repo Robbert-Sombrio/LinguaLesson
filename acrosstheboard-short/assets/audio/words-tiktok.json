@@ -1,0 +1,314 @@
+[
+ {
+  "text": "Fortune",
+  "start": 0.08,
+  "end": 0.57,
+  "id": "w0"
+ },
+ {
+  "text": "calls",
+  "start": 0.57,
+  "end": 0.98,
+  "id": "w1"
+ },
+ {
+  "text": "them",
+  "start": 0.98,
+  "end": 1.3,
+  "id": "w2"
+ },
+ {
+  "text": "peanut",
+  "start": 1.3,
+  "end": 1.79,
+  "id": "w3"
+ },
+ {
+  "text": "butter",
+  "start": 1.79,
+  "end": 2.28,
+  "id": "w4"
+ },
+ {
+  "text": "raises.",
+  "start": 2.28,
+  "end": 2.8,
+  "id": "w5"
+ },
+ {
+  "text": "Around",
+  "start": 2.88,
+  "end": 3.31,
+  "id": "w6"
+ },
+ {
+  "text": "44%",
+  "start": 3.31,
+  "end": 3.9,
+  "id": "w7"
+ },
+ {
+  "text": "of",
+  "start": 3.9,
+  "end": 3.91,
+  "id": "w8"
+ },
+ {
+  "text": "employers",
+  "start": 4.07,
+  "end": 4.83,
+  "id": "w9"
+ },
+ {
+  "text": "plan",
+  "start": 4.83,
+  "end": 5.14,
+  "id": "w10"
+ },
+ {
+  "text": "uniform",
+  "start": 5.14,
+  "end": 5.95,
+  "id": "w11"
+ },
+ {
+  "text": "across-the-board",
+  "start": 6.04,
+  "end": 7.07,
+  "id": "w12"
+ },
+ {
+  "text": "wage",
+  "start": 7.23,
+  "end": 7.39,
+  "id": "w13"
+ },
+ {
+  "text": "bumps.",
+  "start": 7.39,
+  "end": 7.99,
+  "id": "w14"
+ },
+ {
+  "text": "Across-the-board",
+  "start": 8.08,
+  "end": 9.11,
+  "id": "w15"
+ },
+ {
+  "text": "means",
+  "start": 9.27,
+  "end": 9.52,
+  "id": "w16"
+ },
+ {
+  "text": "applied",
+  "start": 9.52,
+  "end": 10.03,
+  "id": "w17"
+ },
+ {
+  "text": "equally",
+  "start": 10.03,
+  "end": 10.37,
+  "id": "w18"
+ },
+ {
+  "text": "to",
+  "start": 10.37,
+  "end": 10.82,
+  "id": "w19"
+ },
+ {
+  "text": "everyone.",
+  "start": 10.82,
+  "end": 11.32,
+  "id": "w20"
+ },
+ {
+  "text": "Like",
+  "start": 11.4,
+  "end": 11.55,
+  "id": "w21"
+ },
+ {
+  "text": "peanut",
+  "start": 11.6,
+  "end": 11.95,
+  "id": "w22"
+ },
+ {
+  "text": "butter,",
+  "start": 11.95,
+  "end": 12.43,
+  "id": "w23"
+ },
+ {
+  "text": "spread",
+  "start": 12.59,
+  "end": 12.9,
+  "id": "w24"
+ },
+ {
+  "text": "evenly",
+  "start": 12.98,
+  "end": 13.35,
+  "id": "w25"
+ },
+ {
+  "text": "over",
+  "start": 13.35,
+  "end": 13.65,
+  "id": "w26"
+ },
+ {
+  "text": "the",
+  "start": 13.65,
+  "end": 13.7,
+  "id": "w27"
+ },
+ {
+  "text": "whole",
+  "start": 14.12,
+  "end": 14.23,
+  "id": "w28"
+ },
+ {
+  "text": "slice.",
+  "start": 14.23,
+  "end": 14.8,
+  "id": "w29"
+ },
+ {
+  "text": "Try",
+  "start": 14.92,
+  "end": 15.15,
+  "id": "w30"
+ },
+ {
+  "text": "it:",
+  "start": 15.15,
+  "end": 15.67,
+  "id": "w31"
+ },
+ {
+  "text": "\"We're",
+  "start": 15.76,
+  "end": 15.91,
+  "id": "w32"
+ },
+ {
+  "text": "making",
+  "start": 15.96,
+  "end": 16.26,
+  "id": "w33"
+ },
+ {
+  "text": "an",
+  "start": 16.26,
+  "end": 16.36,
+  "id": "w34"
+ },
+ {
+  "text": "across-the-board",
+  "start": 16.36,
+  "end": 17.2,
+  "id": "w35"
+ },
+ {
+  "text": "change",
+  "start": 17.2,
+  "end": 17.56,
+  "id": "w36"
+ },
+ {
+  "text": "to",
+  "start": 17.56,
+  "end": 17.76,
+  "id": "w37"
+ },
+ {
+  "text": "the",
+  "start": 17.76,
+  "end": 18.04,
+  "id": "w38"
+ },
+ {
+  "text": "policy.\"",
+  "start": 18.48,
+  "end": 19,
+  "id": "w39"
+ },
+ {
+  "text": "Comment",
+  "start": 19.08,
+  "end": 19.51,
+  "id": "w40"
+ },
+ {
+  "text": "NEXT",
+  "start": 19.54,
+  "end": 19.85,
+  "id": "w41"
+ },
+ {
+  "text": "for",
+  "start": 19.85,
+  "end": 20.08,
+  "id": "w42"
+ },
+ {
+  "text": "the",
+  "start": 20.08,
+  "end": 20.31,
+  "id": "w43"
+ },
+ {
+  "text": "next",
+  "start": 20.31,
+  "end": 20.57,
+  "id": "w44"
+ },
+ {
+  "text": "word.",
+  "start": 20.66,
+  "end": 21.16,
+  "id": "w45"
+ },
+ {
+  "text": "Follow",
+  "start": 21.28,
+  "end": 21.52,
+  "id": "w46"
+ },
+ {
+  "text": "The",
+  "start": 21.53,
+  "end": 21.67,
+  "id": "w47"
+ },
+ {
+  "text": "Fluent",
+  "start": 21.69,
+  "end": 22,
+  "id": "w48"
+ },
+ {
+  "text": "Edge",
+  "start": 22.01,
+  "end": 22.23,
+  "id": "w49"
+ },
+ {
+  "text": "for",
+  "start": 22.23,
+  "end": 22.31,
+  "id": "w50"
+ },
+ {
+  "text": "more.",
+  "start": 22.47,
+  "end": 22.76,
+  "id": "w51"
+ }
+]

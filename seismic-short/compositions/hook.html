@@ -1,0 +1,62 @@
+<template>
+  <style>
+    @font-face { font-family: "Lora"; src: url("assets/fonts/lora-500-normal.woff2") format("woff2"); font-weight: 400 700; font-style: normal; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .kick { position: absolute; left: 70px; top: 300px; font-family: "Inter", sans-serif; font-size: 30px; font-weight: 700; letter-spacing: 0.2em; color: #e2483f; }
+    .kickc { left: 0; right: 0; text-align: center; }
+    .cardwrap { position: absolute; left: 70px; right: 70px; filter: drop-shadow(0 16px 24px rgba(30,38,51,0.18)); }
+    .card { background: #fbfaf6; padding: 28px 38px 34px; }
+    .cardq { border-left: 12px solid #e3a728; }
+    .mast { font-family: "Lora", serif; font-weight: 700; font-size: 44px; color: #2e3642; border-bottom: 4px double #2e3642; padding-bottom: 10px; display: flex; justify-content: space-between; align-items: baseline; }
+    .mast span { font-family: "Inter", sans-serif; font-size: 28px; font-weight: 700; letter-spacing: 0.14em; color: #555c66; }
+    .src { font-family: "Inter", sans-serif; font-size: 28px; font-weight: 800; letter-spacing: 0.14em; color: #9a6a12; }
+    .head { font-family: "Lora", serif; font-size: 50px; line-height: 1.22; color: #2e3642; margin-top: 14px; }
+    .quote { font-family: "Lora", serif; font-size: 54px; line-height: 1.25; color: #2e3642; margin-top: 12px; }
+    .hw { position: relative; display: inline-block; isolation: isolate; font-weight: 700; }
+    .hw b { position: absolute; left: -8px; right: -8px; top: 20%; bottom: 4%; background: #e3a728; opacity: 0.75; z-index: -1; transform-origin: left center; }
+    .big { position: absolute; left: 0; right: 0; text-align: center; font-family: "Lora", serif; font-weight: 700; color: #2e3642; letter-spacing: -0.02em; }
+    .blk { position: absolute; bottom: 0; height: 110px; display: flex; align-items: center; justify-content: center; font-family: "Lora", serif; font-weight: 700; font-size: 66px; color: #2e3642; background: #b8cce2; }
+    .gold { background: #e3a728; color: #1f2733; }
+    .lab { position: absolute; left: 0; right: 0; text-align: center; font-family: "Lora", serif; font-weight: 700; font-size: 60px; color: #2e3642; }
+    .bubwrap { position: absolute; left: 90px; right: 90px; filter: drop-shadow(0 14px 20px rgba(30,38,51,0.16)); }
+    .bub { background: #fbfaf6; padding: 30px 40px 36px; box-shadow: inset 0 0 0 7px #e3a728; }
+    .line { font-family: "Lora", serif; font-weight: 600; font-size: 60px; line-height: 1.25; color: #2e3642; }
+    .chip { position: absolute; font-family: "Inter", sans-serif; font-size: 34px; font-weight: 800; border-radius: 40px; padding: 12px 30px; }
+    .disc { position: absolute; right: -230px; top: 260px; width: 560px; height: 560px; border-radius: 50%; background: #b8cce2; }
+    .bar { position: absolute; left: -40px; top: 1660px; width: 480px; height: 90px; background: #e3a728; }
+    #s1c { top: 300px; }
+    #s1s { position: absolute; left: 90px; top: 920px; width: 900px; height: 240px; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div class="disc" data-layout-allow-overflow></div>
+    <div class="bar" data-layout-allow-overflow></div>
+    <div class="cardwrap" id="s1c"><div class="card cardq">
+      <div class="src">FORTUNE · 5 TRENDS FOR 2027</div>
+      <div class="quote">"…a year poised to bring <span class="hw" id="s1h"><b></b>seismic shifts</span> in … technology, markets, and the way we live and work."</div>
+    </div></div>
+    <svg id="s1s" viewBox="0 0 900 240" data-layout-allow-overflow>
+      <rect x="0" y="0" width="900" height="240" rx="16" fill="#fbfaf6" />
+      <path id="s1calm" d="M0,116 L6,124 L12,115 L18,125 L24,114 L30,126 L36,114 L42,127 L48,113 L54,127 L60,113 L66,127 L72,113 L78,127 L84,114 L90,126 L96,114 L102,125 L108,115 L114,124 L120,116 L126,123 L132,117 L138,122 L144,118 L150,122 L156,119 L162,121 L168,119 L174,121 L180,119 L186,121 L192,119 L198,122 L204,118 L210,122 L216,117 L222,123 L228,116 L234,124 L240,115 L246,125 L252,114 L258,126 L264,114 L270,127 L276,113 L282,127 L288,113 L294,127 L300,113 L306,127 L312,113 L318,126 L324,114 L330,125 L336,115 L342,125 L348,116 L354,124 L360,117 L366,123 L372,118 L378,122 L384,118 L390,121 L396,119 L402,121 L408,119 L414,121 L420,119 L426,121 L432,118 L438,122 L444,118 L450,123 L456,117 L462,124 L468,116 L474,125 L480,115 L486,126 L492,114 L498,126 L504,113 L510,127 L516,113 L522,127 L528,113 L534,127 L540,113 L546,126 L552,114 L558,126 L564,115 L570,125 L576,116 L582,124 L588,117 L594,123 L600,117 L606,122 L612,118 L618,121 L624,119 L630,121 L636,119 L642,121 L648,119 L654,121 L660,119 L666,122 L672,118 L678,122 L684,117 L690,123 L696,116 L702,124 L708,115 L714,125 L720,114 L726,126 L732,114 L738,127 L744,113 L750,127 L756,113 L762,127 L768,113 L774,127 L780,114 L786,126 L792,114 L798,125 L804,115 L810,124 L816,116 L822,123 L828,117 L834,122 L840,118 L846,122 L852,119 L858,121 L864,119 L870,121 L876,119 L882,121 L888,119 L894,122" fill="none" stroke="#4e6388" stroke-width="5" />
+      <path id="s1quake" d="M0,114 L6,126 L12,114 L18,126 L24,114 L30,126 L36,114 L42,126 L48,114 L54,126 L60,114 L66,126 L72,114 L78,126 L84,114 L90,126 L96,114 L102,126 L108,114 L114,126 L120,114 L126,126 L132,114 L138,126 L144,114 L150,126 L156,114 L162,126 L168,114 L174,126 L180,114 L186,126 L192,114 L198,126 L204,114 L210,126 L216,114 L222,126 L228,114 L234,126 L240,114 L246,127 L252,113 L258,127 L264,113 L270,128 L276,112 L282,129 L288,110 L294,130 L300,108 L306,133 L312,105 L318,136 L324,101 L330,141 L336,96 L342,147 L348,89 L354,155 L360,81 L366,164 L372,72 L378,173 L384,61 L390,184 L396,51 L402,194 L408,42 L414,203 L420,33 L426,210 L432,28 L438,214 L444,24 L450,216 L456,24 L462,214 L468,28 L474,210 L480,33 L486,203 L492,42 L498,194 L504,51 L510,184 L516,61 L522,173 L528,72 L534,164 L540,81 L546,155 L552,89 L558,147 L564,96 L570,141 L576,101 L582,136 L588,105 L594,133 L600,108 L606,130 L612,110 L618,129 L624,112 L630,128 L636,113 L642,127 L648,113 L654,127 L660,114 L666,126 L672,114 L678,126 L684,114 L690,126 L696,114 L702,126 L708,114 L714,126 L720,114 L726,126 L732,114 L738,126 L744,114 L750,126 L756,114 L762,126 L768,114 L774,126 L780,114 L786,126 L792,114 L798,126 L804,114 L810,126 L816,114 L822,126 L828,114 L834,126 L840,114 L846,126 L852,114 L858,126 L864,114 L870,126 L876,114 L882,126 L888,114 L894,126" fill="none" stroke="#e2483f" stroke-width="5" />
+    </svg>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(".disc", { scale: 0 }, { scale: 1, duration: 0.8, ease: "power3.out" }, 0);
+    tl.fromTo(".bar", { x: -520 }, { x: 0, duration: 0.6, ease: "power3.out" }, 0.1);
+    tl.fromTo("#s1c", { y: 240, opacity: 0, rotation: 3 }, { y: 0, opacity: 1, rotation: -1, duration: 0.5, ease: "power3.out" }, 0);
+    tl.fromTo("#s1s", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.6);
+    tl.fromTo("#s1calm", { strokeDasharray: 3000, strokeDashoffset: 3000 }, { strokeDashoffset: 0, duration: 2.2, ease: "none" }, 0.8);
+    tl.fromTo("#s1quake", { strokeDasharray: 3000, strokeDashoffset: 3000, opacity: 0 }, { strokeDashoffset: 0, opacity: 1, duration: 1.4, ease: "power1.inOut" }, 3.2);
+    tl.to("#s1calm", { opacity: 0, duration: 0.3 }, 3.3);
+    tl.fromTo("#s1h b", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.out" }, 3.3);
+    tl.to("#s1c", { x: 8, duration: 0.05, ease: "none", yoyo: true, repeat: 7 }, 3.4);
+    tl.to("#s1c", { rotation: 0.6, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: 2 }, 4.4);
+    tl.to("#s1s", { y: -8, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 2 }, 4.6);
+    tl.to("#s1c, #s1s", { y: -260, opacity: 0, duration: 0.22, ease: "power2.in", stagger: 0.02 }, 7.8);
+    tl.to(".disc", { scale: 0, duration: 0.22 }, 7.8);
+    tl.to(".bar", { x: -520, duration: 0.22 }, 7.8);
+
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

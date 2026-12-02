@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    .cap { position: absolute; left: 70px; right: 70px; top: 1250px; text-align: center; font-family: "Inter", sans-serif; font-size: 50px; font-weight: 700; line-height: 1.3; color: #2e3642; }
+    .cap span { display: inline-block; padding: 0 6px; border-radius: 6px; background-image: linear-gradient(#e3a728cc, #e3a728cc); background-repeat: no-repeat; background-position: left 80%; background-size: 0% 100%; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-0" class="clip cap" data-start="7.360" data-duration="1.400"><span id="cap-0-0">It</span> <span id="cap-0-1">means</span> <span id="cap-0-2">losing</span> <span id="cap-0-3">your</span> <span id="cap-0-4">most</span></div>
+    <div id="cap-1" class="clip cap" data-start="8.760" data-duration="2.260"><span id="cap-1-0">talented</span> <span id="cap-1-1">people</span> <span id="cap-1-2">to</span> <span id="cap-1-3">somewhere</span> <span id="cap-1-4">else.</span></div>
+    <div id="cap-2" class="clip cap" data-start="12.680" data-duration="1.270"><span id="cap-2-0">The</span> <span id="cap-2-1">two</span> <span id="cap-2-2">words</span> <span id="cap-2-3">rhyme,</span></div>
+    <div id="cap-3" class="clip cap" data-start="13.950" data-duration="1.420"><span id="cap-3-0">so</span> <span id="cap-3-1">it&#x27;s</span> <span id="cap-3-2">easy</span> <span id="cap-3-3">to</span> <span id="cap-3-4">remember.</span></div>
+    <div id="cap-4" class="clip cap" data-start="15.370" data-duration="1.100"><span id="cap-4-0">Try</span> <span id="cap-4-1">it:</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cap-0-0", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 7.440);
+    tl.fromTo("#cap-0-1", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 7.540);
+    tl.fromTo("#cap-0-2", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 7.890);
+    tl.fromTo("#cap-0-3", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 8.320);
+    tl.fromTo("#cap-0-4", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 8.710);
+    tl.fromTo("#cap-0", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, 7.360);
+    tl.fromTo("#cap-1-0", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 8.840);
+    tl.fromTo("#cap-1-1", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 9.280);
+    tl.fromTo("#cap-1-2", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 9.640);
+    tl.fromTo("#cap-1-3", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 9.730);
+    tl.fromTo("#cap-1-4", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 10.320);
+    tl.fromTo("#cap-1", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, 8.760);
+    tl.fromTo("#cap-2-0", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 12.760);
+    tl.fromTo("#cap-2-1", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 12.980);
+    tl.fromTo("#cap-2-2", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 13.160);
+    tl.fromTo("#cap-2-3", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 13.520);
+    tl.fromTo("#cap-2", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, 12.680);
+    tl.fromTo("#cap-3-0", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 14.030);
+    tl.fromTo("#cap-3-1", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 14.140);
+    tl.fromTo("#cap-3-2", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 14.360);
+    tl.fromTo("#cap-3-3", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 14.590);
+    tl.fromTo("#cap-3-4", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 14.700);
+    tl.fromTo("#cap-3", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, 13.950);
+    tl.fromTo("#cap-4-0", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 15.450);
+    tl.fromTo("#cap-4-1", { backgroundSize: "0% 100%" }, { backgroundSize: "100% 100%", duration: 0.12, ease: "none" }, 15.760);
+    tl.fromTo("#cap-4", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, 15.370);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

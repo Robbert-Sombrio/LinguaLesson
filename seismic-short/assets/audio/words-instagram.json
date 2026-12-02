@@ -1,0 +1,374 @@
+[
+ {
+  "text": "Fortune",
+  "start": 0.09,
+  "end": 0.62,
+  "id": "w0"
+ },
+ {
+  "text": "says",
+  "start": 0.62,
+  "end": 1.16,
+  "id": "w1"
+ },
+ {
+  "text": "2027",
+  "start": 1.24,
+  "end": 2.14,
+  "id": "w2"
+ },
+ {
+  "text": "is",
+  "start": 2.14,
+  "end": 2.3,
+  "id": "w3"
+ },
+ {
+  "text": "poised",
+  "start": 2.3,
+  "end": 2.74,
+  "id": "w4"
+ },
+ {
+  "text": "to",
+  "start": 2.8,
+  "end": 2.95,
+  "id": "w5"
+ },
+ {
+  "text": "bring",
+  "start": 2.95,
+  "end": 3.32,
+  "id": "w6"
+ },
+ {
+  "text": "seismic",
+  "start": 3.32,
+  "end": 3.84,
+  "id": "w7"
+ },
+ {
+  "text": "shifts",
+  "start": 3.84,
+  "end": 4.3,
+  "id": "w8"
+ },
+ {
+  "text": "in",
+  "start": 4.38,
+  "end": 4.47,
+  "id": "w9"
+ },
+ {
+  "text": "technology,",
+  "start": 4.47,
+  "end": 5.53,
+  "id": "w10"
+ },
+ {
+  "text": "markets,",
+  "start": 5.54,
+  "end": 6.36,
+  "id": "w11"
+ },
+ {
+  "text": "and",
+  "start": 6.36,
+  "end": 6.54,
+  "id": "w12"
+ },
+ {
+  "text": "the",
+  "start": 6.54,
+  "end": 6.67,
+  "id": "w13"
+ },
+ {
+  "text": "way",
+  "start": 6.78,
+  "end": 6.9,
+  "id": "w14"
+ },
+ {
+  "text": "we",
+  "start": 6.9,
+  "end": 7.02,
+  "id": "w15"
+ },
+ {
+  "text": "live",
+  "start": 7.02,
+  "end": 7.28,
+  "id": "w16"
+ },
+ {
+  "text": "and",
+  "start": 7.28,
+  "end": 7.53,
+  "id": "w17"
+ },
+ {
+  "text": "work.",
+  "start": 7.53,
+  "end": 8.12,
+  "id": "w18"
+ },
+ {
+  "text": "Seismic,",
+  "start": 8.2,
+  "end": 9.36,
+  "id": "w19"
+ },
+ {
+  "text": "SIZE\u2026",
+  "start": 9.36,
+  "end": 10.47,
+  "id": "w20"
+ },
+ {
+  "text": "mick.",
+  "start": 10.47,
+  "end": 11.4,
+  "id": "w21"
+ },
+ {
+  "text": "stress",
+  "start": 11.4,
+  "end": 12.05,
+  "id": "w22"
+ },
+ {
+  "text": "on",
+  "start": 12.05,
+  "end": 12.23,
+  "id": "w23"
+ },
+ {
+  "text": "SIZE.",
+  "start": 12.26,
+  "end": 13.03,
+  "id": "w24"
+ },
+ {
+  "text": "Literally,",
+  "start": 13.13,
+  "end": 13.81,
+  "id": "w25"
+ },
+ {
+  "text": "it",
+  "start": 13.81,
+  "end": 13.95,
+  "id": "w26"
+ },
+ {
+  "text": "means",
+  "start": 13.95,
+  "end": 14.3,
+  "id": "w27"
+ },
+ {
+  "text": "related",
+  "start": 14.3,
+  "end": 14.79,
+  "id": "w28"
+ },
+ {
+  "text": "to",
+  "start": 14.79,
+  "end": 14.93,
+  "id": "w29"
+ },
+ {
+  "text": "earthquakes.",
+  "start": 14.93,
+  "end": 15.92,
+  "id": "w30"
+ },
+ {
+  "text": "In",
+  "start": 16,
+  "end": 16.07,
+  "id": "w31"
+ },
+ {
+  "text": "business,",
+  "start": 16.07,
+  "end": 16.83,
+  "id": "w32"
+ },
+ {
+  "text": "it",
+  "start": 16.83,
+  "end": 16.85,
+  "id": "w33"
+ },
+ {
+  "text": "means",
+  "start": 17.16,
+  "end": 17.39,
+  "id": "w34"
+ },
+ {
+  "text": "huge",
+  "start": 17.39,
+  "end": 17.7,
+  "id": "w35"
+ },
+ {
+  "text": "and",
+  "start": 17.7,
+  "end": 17.93,
+  "id": "w36"
+ },
+ {
+  "text": "transformative.",
+  "start": 17.93,
+  "end": 19.32,
+  "id": "w37"
+ },
+ {
+  "text": "Try",
+  "start": 19.4,
+  "end": 19.58,
+  "id": "w38"
+ },
+ {
+  "text": "it:",
+  "start": 19.61,
+  "end": 19.97,
+  "id": "w39"
+ },
+ {
+  "text": "\"This",
+  "start": 19.97,
+  "end": 20.23,
+  "id": "w40"
+ },
+ {
+  "text": "is",
+  "start": 20.23,
+  "end": 20.56,
+  "id": "w41"
+ },
+ {
+  "text": "a",
+  "start": 20.56,
+  "end": 20.62,
+  "id": "w42"
+ },
+ {
+  "text": "seismic",
+  "start": 20.62,
+  "end": 21.27,
+  "id": "w43"
+ },
+ {
+  "text": "shift",
+  "start": 21.27,
+  "end": 21.69,
+  "id": "w44"
+ },
+ {
+  "text": "in",
+  "start": 21.8,
+  "end": 21.94,
+  "id": "w45"
+ },
+ {
+  "text": "how",
+  "start": 21.94,
+  "end": 22.22,
+  "id": "w46"
+ },
+ {
+  "text": "we",
+  "start": 22.22,
+  "end": 22.41,
+  "id": "w47"
+ },
+ {
+  "text": "work.\"",
+  "start": 22.41,
+  "end": 23.06,
+  "id": "w48"
+ },
+ {
+  "text": "Save",
+  "start": 23.2,
+  "end": 23.36,
+  "id": "w49"
+ },
+ {
+  "text": "this",
+  "start": 23.36,
+  "end": 23.6,
+  "id": "w50"
+ },
+ {
+  "text": "for",
+  "start": 23.6,
+  "end": 23.78,
+  "id": "w51"
+ },
+ {
+  "text": "your",
+  "start": 23.78,
+  "end": 24.02,
+  "id": "w52"
+ },
+ {
+  "text": "next",
+  "start": 24.02,
+  "end": 24.05,
+  "id": "w53"
+ },
+ {
+  "text": "meeting.",
+  "start": 24.36,
+  "end": 24.86,
+  "id": "w54"
+ },
+ {
+  "text": "Follow",
+  "start": 24.95,
+  "end": 25.23,
+  "id": "w55"
+ },
+ {
+  "text": "The",
+  "start": 25.23,
+  "end": 25.41,
+  "id": "w56"
+ },
+ {
+  "text": "Fluent",
+  "start": 25.41,
+  "end": 25.77,
+  "id": "w57"
+ },
+ {
+  "text": "Edge",
+  "start": 25.77,
+  "end": 25.79,
+  "id": "w58"
+ },
+ {
+  "text": "for",
+  "start": 26.1,
+  "end": 26.2,
+  "id": "w59"
+ },
+ {
+  "text": "more",
+  "start": 26.2,
+  "end": 26.44,
+  "id": "w60"
+ },
+ {
+  "text": "words.",
+  "start": 26.44,
+  "end": 26.95,
+  "id": "w61"
+ }
+]
