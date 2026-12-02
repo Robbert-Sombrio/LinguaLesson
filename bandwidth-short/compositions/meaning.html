@@ -1,0 +1,58 @@
+<template>
+  <style>
+    @font-face { font-family: "Lora"; src: url("assets/fonts/lora-500-normal.woff2") format("woff2"); font-weight: 400 700; font-style: normal; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .mn-kick { position: absolute; left: 0; right: 0; top: 320px; text-align: center; font-family: "Inter", sans-serif; font-size: 30px; font-weight: 700; letter-spacing: 0.2em; color: #e2483f; }
+    #mn-pipe { position: absolute; left: 60px; top: 440px; width: 960px; height: 420px; }
+    #mn-lab0 { position: absolute; left: 0; right: 0; top: 900px; text-align: center; font-family: "Lora", serif; font-weight: 700; font-size: 62px; color: #2e3642; }
+    #mn-you { position: absolute; left: 90px; top: 430px; width: 900px; height: 600px; }
+    #mn-lab1 { position: absolute; left: 0; right: 0; top: 1060px; text-align: center; font-family: "Lora", serif; font-weight: 700; font-size: 62px; color: #2e3642; }
+  </style>
+  <div id="root" data-composition-id="meaning" data-width="1080" data-height="1920">
+    <div class="mn-kick" id="mn-k0">LITERALLY</div>
+    <div class="mn-kick" id="mn-k1">AT WORK</div>
+    <svg id="mn-pipe" viewBox="0 0 960 420" data-layout-allow-overflow>
+      <defs><clipPath id="mn-clip"><rect x="45" y="135" width="870" height="150" rx="75" /></clipPath></defs>
+      <rect x="40" y="130" width="880" height="160" rx="80" fill="#fbfaf6" stroke="#2e3642" stroke-width="10" />
+      <g id="mn-data" clip-path="url(#mn-clip)">
+        <rect class="mn-pk" x="-60" y="180" width="60" height="60" rx="10" fill="#4e6388" />
+        <rect class="mn-pk" x="-60" y="180" width="60" height="60" rx="10" fill="#e3a728" />
+        <rect class="mn-pk" x="-60" y="180" width="60" height="60" rx="10" fill="#8fa6c2" />
+        <rect class="mn-pk" x="-60" y="180" width="60" height="60" rx="10" fill="#e2483f" />
+        <rect class="mn-pk" x="-60" y="180" width="60" height="60" rx="10" fill="#4e6388" />
+        <rect class="mn-pk" x="-60" y="180" width="60" height="60" rx="10" fill="#e3a728" />
+      </g>
+      <g id="mn-arrows" stroke="#2e3642" stroke-width="6" stroke-linecap="round"><line x1="430" y1="70" x2="430" y2="120" /><path d="M412 102 L430 124 L448 102" fill="none" /><line x1="430" y1="350" x2="430" y2="300" /><path d="M412 318 L430 296 L448 318" fill="none" /></g>
+    </svg>
+    <div id="mn-lab0">how much it can carry</div>
+    <svg id="mn-you" viewBox="0 0 900 600" data-layout-allow-overflow>
+      <g id="mn-person"><circle cx="110" cy="210" r="62" fill="#4e6388" /><path d="M20 450 V350 a90 90 0 0 1 180 0 V450 Z" fill="#4e6388" /><text x="110" y="500" text-anchor="middle" font-family="Inter" font-size="30" font-weight="800" fill="#2e3642">YOU</text></g>
+      <rect x="260" y="140" width="600" height="320" rx="20" fill="none" stroke="#2e3642" stroke-width="10" />
+      <g font-family="Inter" font-size="30" font-weight="800">
+        <g class="mn-chip"><rect x="280" y="380" width="560" height="62" rx="12" fill="#8fa6c2" /><text x="560" y="421" text-anchor="middle" fill="#1f2733">EMAILS</text></g>
+        <g class="mn-chip"><rect x="280" y="310" width="560" height="62" rx="12" fill="#4e6388" /><text x="560" y="351" text-anchor="middle" fill="#fbfaf6">CALLS</text></g>
+        <g class="mn-chip"><rect x="280" y="240" width="560" height="62" rx="12" fill="#e3a728" /><text x="560" y="281" text-anchor="middle" fill="#1f2733">REQUESTS</text></g>
+        <g class="mn-chip"><rect x="280" y="170" width="560" height="62" rx="12" fill="#e2483f" /><text x="560" y="211" text-anchor="middle" fill="#fbfaf6">PINGS</text></g>
+      </g>
+    </svg>
+    <div id="mn-lab1">how much you can handle</div>
+  </div>
+  <script>
+    // Cue times (local, scene starts at 6.9 s): "Literally" / "data" / "carry" / "At work" / "how much you can handle"
+    const T = { lit: 0.2, data: 1.6, carry: 2.85, work: 3.45, handle: 4.3, out: 5.3 };
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#mn-k0", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, T.lit);
+    tl.fromTo("#mn-pipe", { opacity: 0, scaleX: 0.3, transformOrigin: "50% 50%" }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "power3.out" }, T.lit);
+    tl.fromTo(".mn-pk", { x: 0 }, { x: 1080, duration: 1.5, ease: "none", stagger: 0.25 }, T.data - 0.6);
+    tl.fromTo("#mn-arrows", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T.carry - 0.3);
+    tl.fromTo("#mn-lab0", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, T.data);
+    tl.to("#mn-k0, #mn-pipe, #mn-lab0", { y: -240, opacity: 0, duration: 0.22, ease: "power2.in", stagger: 0.02 }, T.work - 0.25);
+    tl.fromTo("#mn-k1", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, T.work);
+    tl.fromTo("#mn-you", { opacity: 0, y: 120 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T.work);
+    tl.fromTo(".mn-chip", { x: 700, opacity: 0 }, { x: 0, opacity: 1, duration: 0.25, ease: "back.out(1.4)", stagger: 0.18 }, T.work + 0.35);
+    tl.fromTo("#mn-lab1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, T.work + 0.3);
+    tl.to("#mn-person", { x: 6, duration: 0.06, ease: "none", yoyo: true, repeat: 5 }, T.handle + 0.3);
+    tl.to("#mn-k1, #mn-you, #mn-lab1", { y: -240, opacity: 0, duration: 0.22, ease: "power2.in", stagger: 0.02 }, T.out);
+    window.__timelines["meaning"] = tl;
+  </script>
+</template>

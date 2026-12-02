@@ -1,0 +1,53 @@
+<template>
+  <style>
+    @font-face { font-family: "Lora"; src: url("assets/fonts/lora-500-normal.woff2") format("woff2"); font-weight: 400 700; font-style: normal; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #wk-kicker { position: absolute; left: 70px; top: 300px; font-family: "Inter", sans-serif; font-size: 28px; font-weight: 700; letter-spacing: 0.2em; color: #e2483f; }
+    #wk-cal { position: absolute; left: 70px; top: 350px; width: 940px; height: 460px; filter: drop-shadow(0 14px 20px rgba(30,38,51,0.16)); }
+    #wk-wrap { position: absolute; left: 90px; right: 90px; top: 860px; filter: drop-shadow(0 14px 20px rgba(30,38,51,0.16)); }
+    #wk-bub { background: #fbfaf6; padding: 30px 40px 36px; box-shadow: inset 0 0 0 7px #e3a728; }
+    #wk-line { font-family: "Lora", serif; font-weight: 600; font-size: 58px; line-height: 1.25; color: #2e3642; }
+    #wk-w { position: relative; display: inline-block; isolation: isolate; }
+    #wk-hl { position: absolute; left: -8px; right: -8px; top: 20%; bottom: 4%; background: #e3a728; opacity: 0.75; z-index: -1; transform-origin: left center; }
+    #wk-inv { position: absolute; left: 600px; top: 560px; width: 380px; height: 120px; background: #2e3642; border-radius: 16px; padding: 18px 26px; font-family: "Inter", sans-serif; color: #fbfaf6; }
+    #wk-inv b { display: block; font-size: 28px; color: #b8cfdc; letter-spacing: 0.08em; }
+    #wk-inv span { display: block; font-size: 36px; font-weight: 800; margin-top: 6px; }
+    #wk-x { position: absolute; left: 860px; top: 520px; width: 90px; height: 90px; border-radius: 50%; background: #e2483f; display: flex; align-items: center; justify-content: center; font-family: "Inter", sans-serif; font-size: 56px; font-weight: 800; color: #fbfaf6; }
+  </style>
+  <div id="root" data-composition-id="work" data-width="1080" data-height="1920">
+    <div id="wk-kicker">TRY IT</div>
+    <svg id="wk-cal" viewBox="0 0 940 460" data-layout-allow-overflow>
+      <rect x="0" y="0" width="940" height="460" fill="#fbfaf6" />
+      <rect x="0" y="0" width="940" height="60" fill="#2e3642" />
+      <g font-family="Inter" font-size="28" font-weight="800" fill="#dfe5ee" text-anchor="middle">
+        <text x="94" y="40">MON</text><text x="282" y="40">TUE</text><text x="470" y="40">WED</text><text x="658" y="40">THU</text><text x="846" y="40">FRI</text></g>
+      <g stroke="#d9dcd8" stroke-width="3"><line x1="188" y1="60" x2="188" y2="460" /><line x1="376" y1="60" x2="376" y2="460" /><line x1="564" y1="60" x2="564" y2="460" /><line x1="752" y1="60" x2="752" y2="460" /></g>
+      <g class="wk-blk"><rect x="14" y="76" width="160" height="110" rx="10" fill="#4e6388" /><rect x="14" y="196" width="160" height="80" rx="10" fill="#8fa6c2" /><rect x="14" y="286" width="160" height="160" rx="10" fill="#e3a728" /></g>
+      <g class="wk-blk"><rect x="202" y="76" width="160" height="170" rx="10" fill="#e3a728" /><rect x="202" y="256" width="160" height="190" rx="10" fill="#4e6388" /></g>
+      <g class="wk-blk"><rect x="390" y="76" width="160" height="90" rx="10" fill="#8fa6c2" /><rect x="390" y="176" width="160" height="130" rx="10" fill="#4e6388" /><rect x="390" y="316" width="160" height="130" rx="10" fill="#e2483f" /></g>
+      <g class="wk-blk"><rect x="578" y="76" width="160" height="200" rx="10" fill="#4e6388" /><rect x="578" y="286" width="160" height="160" rx="10" fill="#8fa6c2" /></g>
+      <g class="wk-blk"><rect x="766" y="76" width="160" height="120" rx="10" fill="#e3a728" /><rect x="766" y="206" width="160" height="240" rx="10" fill="#4e6388" /></g>
+    </svg>
+    <div id="wk-inv"><b>NEW INVITE</b><span>Another call?</span></div>
+    <div id="wk-x">✕</div>
+    <div id="wk-wrap"><div id="wk-bub">
+      <div id="wk-line">"I don't have the <span id="wk-w"><b id="wk-hl"></b>bandwidth</span> for another call this week."</div>
+    </div></div>
+  </div>
+  <script>
+    // Cue times (local, scene starts at 18.45 s): "Try it" / "I don't have the bandwidth" / "another call"
+    const T = { kick: 0.1, line: 0.9, hl: 1.55, inv: 2.25, out: 3.6 };
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#wk-kicker", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, T.kick);
+    tl.fromTo("#wk-cal", { y: 300, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.05);
+    tl.fromTo(".wk-blk", { opacity: 0 }, { opacity: 1, duration: 0.15, stagger: 0.08 }, 0.3);
+    tl.fromTo("#wk-wrap", { scale: 0.4, opacity: 0, transformOrigin: "10% 100%" }, { scale: 1, opacity: 1, rotation: -1, duration: 0.35, ease: "back.out(1.6)" }, T.line);
+    tl.fromTo("#wk-hl", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.out" }, T.hl);
+    tl.fromTo("#wk-inv", { x: 500, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, T.inv);
+    tl.to("#wk-inv", { x: 600, rotation: 12, opacity: 0, duration: 0.35, ease: "power2.in" }, T.inv + 0.6);
+    tl.fromTo("#wk-x", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(2.6)" }, T.inv + 0.4);
+    tl.to("#wk-x", { scale: 0, duration: 0.2, ease: "power2.in" }, T.inv + 1.1);
+    tl.to("#wk-kicker, #wk-cal, #wk-wrap", { y: -240, opacity: 0, duration: 0.22, ease: "power2.in", stagger: 0.02 }, T.out);
+    window.__timelines["work"] = tl;
+  </script>
+</template>

@@ -1,0 +1,392 @@
+[
+ {
+  "text": "Harvard",
+  "start": 0.06,
+  "end": 0.5,
+  "id": "w0"
+ },
+ {
+  "text": "Business",
+  "start": 0.5,
+  "end": 1.08,
+  "id": "w1"
+ },
+ {
+  "text": "Review",
+  "start": 1.08,
+  "end": 1.5,
+  "id": "w2"
+ },
+ {
+  "text": "used",
+  "start": 1.51,
+  "end": 1.8,
+  "id": "w3"
+ },
+ {
+  "text": "this",
+  "start": 1.8,
+  "end": 2.01,
+  "id": "w4"
+ },
+ {
+  "text": "word:",
+  "start": 2.4,
+  "end": 2.44,
+  "id": "w5"
+ },
+ {
+  "text": "bandwidth.",
+  "start": 2.5,
+  "end": 3.61,
+  "id": "w6"
+ },
+ {
+  "text": "BAND\u2026",
+  "start": 3.61,
+  "end": 4.45,
+  "id": "w7"
+ },
+ {
+  "text": "width.",
+  "start": 4.9,
+  "end": 5.45,
+  "id": "w8"
+ },
+ {
+  "text": "Stress",
+  "start": 5.45,
+  "end": 6.11,
+  "id": "w9"
+ },
+ {
+  "text": "on",
+  "start": 6.11,
+  "end": 6.32,
+  "id": "w10"
+ },
+ {
+  "text": "BAND.",
+  "start": 6.32,
+  "end": 7.1,
+  "id": "w11"
+ },
+ {
+  "text": "Literally,",
+  "start": 7.16,
+  "end": 7.83,
+  "id": "w12"
+ },
+ {
+  "text": "it's",
+  "start": 7.83,
+  "end": 8.09,
+  "id": "w13"
+ },
+ {
+  "text": "how",
+  "start": 8.09,
+  "end": 8.29,
+  "id": "w14"
+ },
+ {
+  "text": "much",
+  "start": 8.29,
+  "end": 8.54,
+  "id": "w15"
+ },
+ {
+  "text": "data",
+  "start": 8.54,
+  "end": 8.79,
+  "id": "w16"
+ },
+ {
+  "text": "a",
+  "start": 8.86,
+  "end": 8.9,
+  "id": "w17"
+ },
+ {
+  "text": "connection",
+  "start": 8.9,
+  "end": 9.58,
+  "id": "w18"
+ },
+ {
+  "text": "can",
+  "start": 9.58,
+  "end": 9.78,
+  "id": "w19"
+ },
+ {
+  "text": "carry.",
+  "start": 9.78,
+  "end": 10.17,
+  "id": "w20"
+ },
+ {
+  "text": "At",
+  "start": 10.39,
+  "end": 10.47,
+  "id": "w21"
+ },
+ {
+  "text": "work,",
+  "start": 10.47,
+  "end": 10.87,
+  "id": "w22"
+ },
+ {
+  "text": "it's",
+  "start": 10.87,
+  "end": 11.12,
+  "id": "w23"
+ },
+ {
+  "text": "how",
+  "start": 11.19,
+  "end": 11.33,
+  "id": "w24"
+ },
+ {
+  "text": "much",
+  "start": 11.33,
+  "end": 11.6,
+  "id": "w25"
+ },
+ {
+  "text": "you",
+  "start": 11.6,
+  "end": 11.8,
+  "id": "w26"
+ },
+ {
+  "text": "can",
+  "start": 11.8,
+  "end": 12,
+  "id": "w27"
+ },
+ {
+  "text": "handle.",
+  "start": 12,
+  "end": 12.41,
+  "id": "w28"
+ },
+ {
+  "text": "HBR",
+  "start": 12.71,
+  "end": 12.9,
+  "id": "w29"
+ },
+ {
+  "text": "says",
+  "start": 12.94,
+  "end": 13.22,
+  "id": "w30"
+ },
+ {
+  "text": "constant",
+  "start": 13.22,
+  "end": 13.87,
+  "id": "w31"
+ },
+ {
+  "text": "interruptions",
+  "start": 13.87,
+  "end": 14.7,
+  "id": "w32"
+ },
+ {
+  "text": "leave",
+  "start": 15.11,
+  "end": 15.16,
+  "id": "w33"
+ },
+ {
+  "text": "employees",
+  "start": 15.16,
+  "end": 15.68,
+  "id": "w34"
+ },
+ {
+  "text": "without",
+  "start": 15.76,
+  "end": 16.13,
+  "id": "w35"
+ },
+ {
+  "text": "bandwidth",
+  "start": 16.13,
+  "end": 16.67,
+  "id": "w36"
+ },
+ {
+  "text": "to",
+  "start": 16.68,
+  "end": 16.8,
+  "id": "w37"
+ },
+ {
+  "text": "notice",
+  "start": 16.8,
+  "end": 17.16,
+  "id": "w38"
+ },
+ {
+  "text": "the",
+  "start": 17.16,
+  "end": 17.35,
+  "id": "w39"
+ },
+ {
+  "text": "support",
+  "start": 17.35,
+  "end": 17.69,
+  "id": "w40"
+ },
+ {
+  "text": "around",
+  "start": 17.69,
+  "end": 18.17,
+  "id": "w41"
+ },
+ {
+  "text": "them.",
+  "start": 18.17,
+  "end": 18.61,
+  "id": "w42"
+ },
+ {
+  "text": "Try",
+  "start": 18.67,
+  "end": 18.94,
+  "id": "w43"
+ },
+ {
+  "text": "it:",
+  "start": 18.94,
+  "end": 19.38,
+  "id": "w44"
+ },
+ {
+  "text": "\"I",
+  "start": 19.38,
+  "end": 19.4,
+  "id": "w45"
+ },
+ {
+  "text": "don't",
+  "start": 19.47,
+  "end": 19.68,
+  "id": "w46"
+ },
+ {
+  "text": "have",
+  "start": 19.68,
+  "end": 19.88,
+  "id": "w47"
+ },
+ {
+  "text": "the",
+  "start": 19.88,
+  "end": 20.03,
+  "id": "w48"
+ },
+ {
+  "text": "bandwidth",
+  "start": 20.03,
+  "end": 20.52,
+  "id": "w49"
+ },
+ {
+  "text": "for",
+  "start": 20.57,
+  "end": 20.74,
+  "id": "w50"
+ },
+ {
+  "text": "another",
+  "start": 20.74,
+  "end": 21.25,
+  "id": "w51"
+ },
+ {
+  "text": "call",
+  "start": 21.25,
+  "end": 21.54,
+  "id": "w52"
+ },
+ {
+  "text": "this",
+  "start": 21.54,
+  "end": 21.83,
+  "id": "w53"
+ },
+ {
+  "text": "week.\"",
+  "start": 21.83,
+  "end": 22.36,
+  "id": "w54"
+ },
+ {
+  "text": "Subscribe",
+  "start": 22.42,
+  "end": 22.93,
+  "id": "w55"
+ },
+ {
+  "text": "to",
+  "start": 22.93,
+  "end": 23.05,
+  "id": "w56"
+ },
+ {
+  "text": "The",
+  "start": 23.05,
+  "end": 23.24,
+  "id": "w57"
+ },
+ {
+  "text": "Fluent",
+  "start": 23.24,
+  "end": 23.62,
+  "id": "w58"
+ },
+ {
+  "text": "Edge",
+  "start": 23.62,
+  "end": 23.89,
+  "id": "w59"
+ },
+ {
+  "text": "for",
+  "start": 23.89,
+  "end": 24.05,
+  "id": "w60"
+ },
+ {
+  "text": "more",
+  "start": 24.06,
+  "end": 24.27,
+  "id": "w61"
+ },
+ {
+  "text": "words",
+  "start": 24.27,
+  "end": 24.4,
+  "id": "w62"
+ },
+ {
+  "text": "like",
+  "start": 24.4,
+  "end": 24.82,
+  "id": "w63"
+ },
+ {
+  "text": "this.",
+  "start": 24.82,
+  "end": 25.14,
+  "id": "w64"
+ }
+]
