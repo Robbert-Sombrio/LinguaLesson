@@ -1,0 +1,446 @@
+[
+ {
+  "text": "NBC",
+  "start": 0.03,
+  "end": 0.58,
+  "id": "w0"
+ },
+ {
+  "text": "News",
+  "start": 0.58,
+  "end": 1.02,
+  "id": "w1"
+ },
+ {
+  "text": "on",
+  "start": 1.45,
+  "end": 1.49,
+  "id": "w2"
+ },
+ {
+  "text": "last",
+  "start": 1.49,
+  "end": 1.76,
+  "id": "w3"
+ },
+ {
+  "text": "month's",
+  "start": 1.76,
+  "end": 2.24,
+  "id": "w4"
+ },
+ {
+  "text": "AI",
+  "start": 2.24,
+  "end": 2.39,
+  "id": "w5"
+ },
+ {
+  "text": "stock",
+  "start": 2.39,
+  "end": 2.77,
+  "id": "w6"
+ },
+ {
+  "text": "selloff:",
+  "start": 2.77,
+  "end": 3.94,
+  "id": "w7"
+ },
+ {
+  "text": "\"The",
+  "start": 3.98,
+  "end": 4.15,
+  "id": "w8"
+ },
+ {
+  "text": "broad",
+  "start": 4.15,
+  "end": 4.5,
+  "id": "w9"
+ },
+ {
+  "text": "selling",
+  "start": 4.5,
+  "end": 4.96,
+  "id": "w10"
+ },
+ {
+  "text": "started",
+  "start": 5.39,
+  "end": 5.5,
+  "id": "w11"
+ },
+ {
+  "text": "in",
+  "start": 5.5,
+  "end": 5.64,
+  "id": "w12"
+ },
+ {
+  "text": "earnest",
+  "start": 5.64,
+  "end": 6.14,
+  "id": "w13"
+ },
+ {
+  "text": "Thursday.\"",
+  "start": 6.14,
+  "end": 6.82,
+  "id": "w14"
+ },
+ {
+  "text": "Earnest,",
+  "start": 6.85,
+  "end": 7.9,
+  "id": "w15"
+ },
+ {
+  "text": "it",
+  "start": 7.9,
+  "end": 8.27,
+  "id": "w16"
+ },
+ {
+  "text": "sounds",
+  "start": 8.27,
+  "end": 8.44,
+  "id": "w17"
+ },
+ {
+  "text": "just",
+  "start": 8.44,
+  "end": 8.69,
+  "id": "w18"
+ },
+ {
+  "text": "like",
+  "start": 8.69,
+  "end": 8.94,
+  "id": "w19"
+ },
+ {
+  "text": "the",
+  "start": 8.94,
+  "end": 9.07,
+  "id": "w20"
+ },
+ {
+  "text": "name",
+  "start": 9.18,
+  "end": 9.38,
+  "id": "w21"
+ },
+ {
+  "text": "Ernest.",
+  "start": 9.38,
+  "end": 10.05,
+  "id": "w22"
+ },
+ {
+  "text": "It",
+  "start": 10.1,
+  "end": 10.26,
+  "id": "w23"
+ },
+ {
+  "text": "means",
+  "start": 10.26,
+  "end": 10.77,
+  "id": "w24"
+ },
+ {
+  "text": "sincere",
+  "start": 10.77,
+  "end": 11.11,
+  "id": "w25"
+ },
+ {
+  "text": "and",
+  "start": 11.51,
+  "end": 11.8,
+  "id": "w26"
+ },
+ {
+  "text": "serious.",
+  "start": 11.8,
+  "end": 12.54,
+  "id": "w27"
+ },
+ {
+  "text": "And",
+  "start": 12.57,
+  "end": 12.81,
+  "id": "w28"
+ },
+ {
+  "text": "in",
+  "start": 12.81,
+  "end": 12.95,
+  "id": "w29"
+ },
+ {
+  "text": "earnest",
+  "start": 12.99,
+  "end": 13.56,
+  "id": "w30"
+ },
+ {
+  "text": "means",
+  "start": 13.99,
+  "end": 14.07,
+  "id": "w31"
+ },
+ {
+  "text": "seriously",
+  "start": 14.07,
+  "end": 14.79,
+  "id": "w32"
+ },
+ {
+  "text": "with",
+  "start": 14.9,
+  "end": 15.24,
+  "id": "w33"
+ },
+ {
+  "text": "full",
+  "start": 15.24,
+  "end": 15.6,
+  "id": "w34"
+ },
+ {
+  "text": "effort.",
+  "start": 15.6,
+  "end": 16.46,
+  "id": "w35"
+ },
+ {
+  "text": "Careful",
+  "start": 16.49,
+  "end": 16.97,
+  "id": "w36"
+ },
+ {
+  "text": "though:",
+  "start": 16.97,
+  "end": 17.52,
+  "id": "w37"
+ },
+ {
+  "text": "a",
+  "start": 17.52,
+  "end": 17.91,
+  "id": "w38"
+ },
+ {
+  "text": "little",
+  "start": 17.91,
+  "end": 18.1,
+  "id": "w39"
+ },
+ {
+  "text": "too",
+  "start": 18.1,
+  "end": 18.32,
+  "id": "w40"
+ },
+ {
+  "text": "earnest",
+  "start": 18.32,
+  "end": 18.88,
+  "id": "w41"
+ },
+ {
+  "text": "means",
+  "start": 18.88,
+  "end": 19.22,
+  "id": "w42"
+ },
+ {
+  "text": "too",
+  "start": 19.22,
+  "end": 19.54,
+  "id": "w43"
+ },
+ {
+  "text": "serious,",
+  "start": 19.54,
+  "end": 20.3,
+  "id": "w44"
+ },
+ {
+  "text": "even",
+  "start": 20.33,
+  "end": 20.66,
+  "id": "w45"
+ },
+ {
+  "text": "a",
+  "start": 20.66,
+  "end": 20.72,
+  "id": "w46"
+ },
+ {
+  "text": "bit",
+  "start": 20.75,
+  "end": 21.02,
+  "id": "w47"
+ },
+ {
+  "text": "naive.",
+  "start": 21.02,
+  "end": 21.74,
+  "id": "w48"
+ },
+ {
+  "text": "Try",
+  "start": 21.77,
+  "end": 21.99,
+  "id": "w49"
+ },
+ {
+  "text": "it:",
+  "start": 21.99,
+  "end": 22.31,
+  "id": "w50"
+ },
+ {
+  "text": "\"Her",
+  "start": 22.31,
+  "end": 22.55,
+  "id": "w51"
+ },
+ {
+  "text": "earnest",
+  "start": 22.55,
+  "end": 22.79,
+  "id": "w52"
+ },
+ {
+  "text": "appeal",
+  "start": 23.19,
+  "end": 23.64,
+  "id": "w53"
+ },
+ {
+  "text": "worked.",
+  "start": 23.64,
+  "end": 24.42,
+  "id": "w54"
+ },
+ {
+  "text": "Nobody",
+  "start": 24.45,
+  "end": 24.82,
+  "id": "w55"
+ },
+ {
+  "text": "questioned",
+  "start": 24.82,
+  "end": 25.44,
+  "id": "w56"
+ },
+ {
+  "text": "whether",
+  "start": 25.87,
+  "end": 25.96,
+  "id": "w57"
+ },
+ {
+  "text": "she",
+  "start": 25.96,
+  "end": 26.16,
+  "id": "w58"
+ },
+ {
+  "text": "meant",
+  "start": 26.16,
+  "end": 26.49,
+  "id": "w59"
+ },
+ {
+  "text": "it.\"",
+  "start": 26.49,
+  "end": 26.86,
+  "id": "w60"
+ },
+ {
+  "text": "Save",
+  "start": 26.89,
+  "end": 27.09,
+  "id": "w61"
+ },
+ {
+  "text": "this",
+  "start": 27.09,
+  "end": 27.32,
+  "id": "w62"
+ },
+ {
+  "text": "for",
+  "start": 27.32,
+  "end": 27.49,
+  "id": "w63"
+ },
+ {
+  "text": "your",
+  "start": 27.49,
+  "end": 27.71,
+  "id": "w64"
+ },
+ {
+  "text": "next",
+  "start": 27.72,
+  "end": 27.91,
+  "id": "w65"
+ },
+ {
+  "text": "meeting.",
+  "start": 28.31,
+  "end": 28.58,
+  "id": "w66"
+ },
+ {
+  "text": "Follow",
+  "start": 28.61,
+  "end": 28.95,
+  "id": "w67"
+ },
+ {
+  "text": "The",
+  "start": 28.96,
+  "end": 29.15,
+  "id": "w68"
+ },
+ {
+  "text": "Fluent",
+  "start": 29.15,
+  "end": 29.47,
+  "id": "w69"
+ },
+ {
+  "text": "Edge",
+  "start": 29.47,
+  "end": 29.66,
+  "id": "w70"
+ },
+ {
+  "text": "for",
+  "start": 29.66,
+  "end": 30.03,
+  "id": "w71"
+ },
+ {
+  "text": "more",
+  "start": 30.03,
+  "end": 30.22,
+  "id": "w72"
+ },
+ {
+  "text": "words.",
+  "start": 30.22,
+  "end": 30.69,
+  "id": "w73"
+ }
+]

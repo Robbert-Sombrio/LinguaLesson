@@ -1,0 +1,61 @@
+<template>
+  <style>
+    @font-face { font-family: "Lora"; src: url("assets/fonts/lora-500-normal.woff2") format("woff2"); font-weight: 400 700; font-style: normal; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .kick { position: absolute; left: 70px; top: 300px; font-family: "Inter", sans-serif; font-size: 30px; font-weight: 700; letter-spacing: 0.2em; color: #e2483f; }
+    .kickc { left: 0; right: 0; text-align: center; }
+    .cardwrap { position: absolute; left: 70px; right: 70px; filter: drop-shadow(0 16px 24px rgba(30,38,51,0.18)); }
+    .card { background: #fbfaf6; padding: 28px 38px 34px; }
+    .cardq { border-left: 12px solid #e3a728; }
+    .mast { font-family: "Lora", serif; font-weight: 700; font-size: 44px; color: #2e3642; border-bottom: 4px double #2e3642; padding-bottom: 10px; display: flex; justify-content: space-between; align-items: baseline; }
+    .mast span { font-family: "Inter", sans-serif; font-size: 28px; font-weight: 700; letter-spacing: 0.14em; color: #555c66; }
+    .src { font-family: "Inter", sans-serif; font-size: 28px; font-weight: 800; letter-spacing: 0.14em; color: #9a6a12; }
+    .head { font-family: "Lora", serif; font-size: 50px; line-height: 1.22; color: #2e3642; margin-top: 14px; }
+    .quote { font-family: "Lora", serif; font-size: 54px; line-height: 1.25; color: #2e3642; margin-top: 12px; }
+    .hw { position: relative; display: inline-block; isolation: isolate; font-weight: 700; }
+    .hw b { position: absolute; left: -8px; right: -8px; top: 20%; bottom: 4%; background: #e3a728; opacity: 0.75; z-index: -1; transform-origin: left center; }
+    .big { position: absolute; left: 0; right: 0; text-align: center; font-family: "Lora", serif; font-weight: 700; color: #2e3642; letter-spacing: -0.02em; }
+    .blk { position: absolute; bottom: 0; height: 110px; display: flex; align-items: center; justify-content: center; font-family: "Lora", serif; font-weight: 700; font-size: 66px; color: #2e3642; background: #b8cce2; }
+    .gold { background: #e3a728; color: #1f2733; }
+    .lab { position: absolute; left: 0; right: 0; text-align: center; font-family: "Lora", serif; font-weight: 700; font-size: 60px; color: #2e3642; }
+    .bubwrap { position: absolute; left: 90px; right: 90px; filter: drop-shadow(0 14px 20px rgba(30,38,51,0.16)); }
+    .bub { background: #fbfaf6; padding: 30px 40px 36px; box-shadow: inset 0 0 0 7px #e3a728; }
+    .line { font-family: "Lora", serif; font-weight: 600; font-size: 60px; line-height: 1.25; color: #2e3642; }
+    .chip { position: absolute; font-family: "Inter", sans-serif; font-size: 34px; font-weight: 800; border-radius: 40px; padding: 12px 30px; }
+    .disc { position: absolute; right: -230px; top: 260px; width: 560px; height: 560px; border-radius: 50%; background: #b8cce2; }
+    .bar { position: absolute; left: -40px; top: 1660px; width: 480px; height: 90px; background: #e3a728; }
+    #s3k { top: 300px; }
+    #s3j { position: absolute; left: 90px; top: 380px; width: 400px; height: 560px; }
+    .ch { position: absolute; left: 540px; font-family: "Lora", serif; font-weight: 700; font-size: 58px; color: #2e3642; border-left: 10px solid #e3a728; padding-left: 22px; }
+    #s3c0 { top: 470px; } #s3c1 { top: 590px; } #s3c2 { top: 710px; font-size: 44px; line-height: 1.2; color: #555c66; }
+    #s3a { left: 540px; top: 880px; background: #2e3642; color: #fbfaf6; }
+  </style>
+  <div id="root" data-composition-id="meaning" data-width="1080" data-height="1920">
+    <div class="kick kickc" id="s3k">IT'S THE</div>
+    <svg id="s3j" viewBox="0 0 400 560" data-layout-allow-overflow>
+      <defs><clipPath id="s3cl"><path d="M60 120 H340 V500 a30 30 0 0 1 -30 30 H90 a30 30 0 0 1 -30 -30 Z" /></clipPath></defs>
+      <rect id="s3fill" x="60" y="120" width="280" height="410" fill="#e3a728" clip-path="url(#s3cl)" />
+      <path d="M60 120 H340 V500 a30 30 0 0 1 -30 30 H90 a30 30 0 0 1 -30 -30 Z" fill="none" stroke="#2e3642" stroke-width="10" />
+      <rect x="40" y="90" width="320" height="34" rx="8" fill="#2e3642" />
+      <text x="200" y="40" text-anchor="middle" font-family="Inter" font-weight="800" font-size="28" letter-spacing="3" fill="#2e3642">BANK OF</text>
+      <text x="200" y="74" text-anchor="middle" font-family="Inter" font-weight="800" font-size="28" letter-spacing="3" fill="#2e3642">GOODWILL</text>
+    </svg>
+    <div class="ch" id="s3c0">trust</div>
+    <div class="ch" id="s3c1">good feeling</div>
+    <div class="ch" id="s3c2">built up<br/>over time</div>
+    <div class="chip" id="s3a">you · your company</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s3k", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.05);
+    tl.fromTo("#s3j", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.2);
+    tl.fromTo("#s3fill", { attr: { y: 530 } }, { attr: { y: 300 }, duration: 3.4, ease: "none" }, 0.5);
+    tl.fromTo("#s3c0", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.5);
+    tl.fromTo("#s3c1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 1.05);
+    tl.fromTo("#s3c2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 2.3);
+    tl.fromTo("#s3a", { scale: 0.4, opacity: 0, transformOrigin: "10% 100%" }, { scale: 1, opacity: 1, rotation: -1, duration: 0.35, ease: "back.out(1.6)" }, 3.15);
+    tl.to("#s3k, #s3j, #s3c0, #s3c1, #s3c2, #s3a", { y: -260, opacity: 0, duration: 0.22, ease: "power2.in", stagger: 0.02 }, 4.4);
+
+    window.__timelines["meaning"] = tl;
+  </script>
+</template>

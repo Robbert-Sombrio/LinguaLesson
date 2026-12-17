@@ -1,0 +1,55 @@
+<template>
+  <style>
+    @font-face { font-family: "Lora"; src: url("assets/fonts/lora-500-normal.woff2") format("woff2"); font-weight: 400 700; font-style: normal; }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .kick { position: absolute; left: 70px; top: 300px; font-family: "Inter", sans-serif; font-size: 30px; font-weight: 700; letter-spacing: 0.2em; color: #e2483f; }
+    .kickc { left: 0; right: 0; text-align: center; }
+    .cardwrap { position: absolute; left: 70px; right: 70px; filter: drop-shadow(0 16px 24px rgba(30,38,51,0.18)); }
+    .card { background: #fbfaf6; padding: 28px 38px 34px; }
+    .cardq { border-left: 12px solid #e3a728; }
+    .mast { font-family: "Lora", serif; font-weight: 700; font-size: 44px; color: #2e3642; border-bottom: 4px double #2e3642; padding-bottom: 10px; display: flex; justify-content: space-between; align-items: baseline; }
+    .mast span { font-family: "Inter", sans-serif; font-size: 28px; font-weight: 700; letter-spacing: 0.14em; color: #555c66; }
+    .src { font-family: "Inter", sans-serif; font-size: 28px; font-weight: 800; letter-spacing: 0.14em; color: #9a6a12; }
+    .head { font-family: "Lora", serif; font-size: 50px; line-height: 1.22; color: #2e3642; margin-top: 14px; }
+    .quote { font-family: "Lora", serif; font-size: 54px; line-height: 1.25; color: #2e3642; margin-top: 12px; }
+    .hw { position: relative; display: inline-block; isolation: isolate; font-weight: 700; }
+    .hw b { position: absolute; left: -8px; right: -8px; top: 20%; bottom: 4%; background: #e3a728; opacity: 0.75; z-index: -1; transform-origin: left center; }
+    .big { position: absolute; left: 0; right: 0; text-align: center; font-family: "Lora", serif; font-weight: 700; color: #2e3642; letter-spacing: -0.02em; }
+    .blk { position: absolute; bottom: 0; height: 110px; display: flex; align-items: center; justify-content: center; font-family: "Lora", serif; font-weight: 700; font-size: 66px; color: #2e3642; background: #b8cce2; }
+    .gold { background: #e3a728; color: #1f2733; }
+    .lab { position: absolute; left: 0; right: 0; text-align: center; font-family: "Lora", serif; font-weight: 700; font-size: 60px; color: #2e3642; }
+    .bubwrap { position: absolute; left: 90px; right: 90px; filter: drop-shadow(0 14px 20px rgba(30,38,51,0.16)); }
+    .bub { background: #fbfaf6; padding: 30px 40px 36px; box-shadow: inset 0 0 0 7px #e3a728; }
+    .line { font-family: "Lora", serif; font-weight: 600; font-size: 60px; line-height: 1.25; color: #2e3642; }
+    .chip { position: absolute; font-family: "Inter", sans-serif; font-size: 34px; font-weight: 800; border-radius: 40px; padding: 12px 30px; }
+    .disc { position: absolute; right: -230px; top: 260px; width: 560px; height: 560px; border-radius: 50%; background: #b8cce2; }
+    .bar { position: absolute; left: -40px; top: 1660px; width: 480px; height: 90px; background: #e3a728; }
+    .meter { position: absolute; left: 90px; top: 560px; width: 900px; height: 360px; }
+    .twin { position: absolute; top: 560px; width: 430px; padding: 34px 30px; background: #fbfaf6; text-align: center; filter: drop-shadow(0 12px 18px rgba(30,38,51,0.14)); }
+    .twin h3 { font-family: "Inter", sans-serif; font-size: 30px; font-weight: 800; letter-spacing: 0.14em; }
+    .twin p { font-family: "Lora", serif; font-size: 52px; font-weight: 700; color: #2e3642; margin-top: 14px; line-height: 1.15; }
+    #s2w { top: 360px; font-size: 170px; }
+    #s2r { position: absolute; left: 240px; top: 600px; width: 600px; height: 120px; }
+    #s2b0 { left: 0; width: 260px; } #s2b1 { left: 280px; width: 320px; }
+    #s2t { position: absolute; left: 290px; top: 800px; width: 500px; background: #e2483f; border-radius: 22px; padding: 18px 18px 22px; text-align: center; transform: rotate(-3deg); }
+    #s2t h4 { font-family: "Inter", sans-serif; font-size: 46px; font-weight: 900; color: #fff; letter-spacing: 0.06em; }
+    #s2t span { display: block; font-family: "Inter", sans-serif; font-size: 30px; font-weight: 700; color: #fff; }
+    #s2t div { background: #fbfaf6; margin-top: 12px; padding: 18px 0; font-family: "Lora", serif; font-style: italic; font-weight: 700; font-size: 74px; color: #2e3642; }
+  </style>
+  <div id="root" data-composition-id="word" data-width="1080" data-height="1920">
+    <div class="big" id="s2w">earnest</div>
+    <div id="s2r"><div class="blk gold" id="s2b0">UR</div><div class="blk" id="s2b1">nest</div></div>
+    <div id="s2t"><h4>HELLO</h4><span>MY NAME IS</span><div>Ernest</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s2w", { opacity: 0, y: 40, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(1.6)" }, 0.1);
+    tl.fromTo("#s2b0", { y: -300, opacity: 0 }, { y: 0, opacity: 1, duration: 0.26, ease: "bounce.out" }, 0.55);
+    tl.fromTo("#s2b1", { y: -300, opacity: 0 }, { y: 0, opacity: 1, duration: 0.26, ease: "bounce.out" }, 0.8);
+    tl.fromTo("#s2t", { opacity: 0, y: 120, rotation: 8 }, { opacity: 1, y: 0, rotation: -3, duration: 0.45, ease: "back.out(1.5)" }, 1.5);
+    tl.to("#s2t", { scale: 1.08, duration: 0.18, yoyo: true, repeat: 1 }, 2.75);
+    tl.to("#s2w, #s2r, #s2t", { y: -260, opacity: 0, duration: 0.22, ease: "power2.in", stagger: 0.02 }, 3.3);
+
+    window.__timelines["word"] = tl;
+  </script>
+</template>
